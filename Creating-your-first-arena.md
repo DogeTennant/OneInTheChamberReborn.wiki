@@ -61,9 +61,9 @@ A particle border will appear for 10 seconds to confirm the region visually. The
 
 ---
 
-## Step 5 — Set the lobby region *(completely optional)*
+## Step 5 - Set the lobby region *(completely optional)*
 
-Same as the arena region, currently only serves a purpose for denying mob spawning. Block protection is handled seperately.
+Same as the arena region, it currently only serves a purpose for denying mob spawning. Block protection is handled separately.
 
 Same two-step process as the arena region:
 
