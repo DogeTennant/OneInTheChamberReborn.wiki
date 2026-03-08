@@ -12,7 +12,7 @@ Run `/oitcr rewards` (requires `oitcr.admin`) to open the GUI.
 
 ## Main Menu
 
-The main menu shows three buttons — 1st place, 2nd place, and 3rd place.
+The main menu shows three buttons: 1st place, 2nd place, and 3rd place.
 
 - **Left-click** to open its edit screen (only available when enabled)
 - **Right-click** to toggle it on or off (1st place is always enabled and cannot be toggled)
