@@ -1,6 +1,6 @@
 # OneInTheChamberReborn Wiki
 
-Welcome to the official documentation for **OneInTheChamberReborn** — a remade, fully-featured One in the Chamber PvP minigame plugin for Paper/Spigot 1.21+.
+Welcome to the official documentation for **OneInTheChamberReborn** - a remade, fully-featured One in the Chamber PvP minigame plugin for Paper/Spigot 1.21+.
 
 ---
 
