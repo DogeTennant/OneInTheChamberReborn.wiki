@@ -37,7 +37,7 @@ Welcome to the official documentation for **OneInTheChamberReborn** - a remade, 
 - Player stats (kills, deaths, wins, K/D)
 - Leaderboards for all stat types
 - Rewards system for top 3 finishers with a GUI editor
-- Arena regions with mob/block protection
+- Arena regions with mob protection
 - Particle boundary visualizer
 - Full PlaceholderAPI support
 - MySQL stats backend with automatic YAML migration
