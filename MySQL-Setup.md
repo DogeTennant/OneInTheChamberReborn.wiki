@@ -20,6 +20,7 @@ Using HeidiSQL, phpMyAdmin, or any MySQL client:
 3. Set the collation to `utf8mb4_general_ci`
 
 You do **not** need to create any tables - the plugin creates the `oitcr_stats` table automatically on first connection.
+
 If you already have a running database, simply connect the plugin to the database, and the table will be created.
 
 ---
