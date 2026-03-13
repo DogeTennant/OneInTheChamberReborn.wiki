@@ -85,6 +85,7 @@ All admin commands require the `oitcr.admin` permission.
 | `/oitcr togglebroadcast` | Toggle server-wide win broadcast on/off |
 | `/oitcr language <lang>` | Switch the active language file (e.g. `en_us`, `cs_cz`) |
 | `/oitcr rewards` | Open the rewards configuration GUI |
+| `/oitcr reset <player>` | Resets statistics for a player |
 
 ---
 
