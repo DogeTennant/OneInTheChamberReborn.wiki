@@ -2,8 +2,8 @@
 
 ## Requirements
 
-- Paper or Spigot **1.21** or newer
-- Java **21** or newer
+- Paper or Spigot **1.17** or newer
+- Java **17** or newer (You will need 17 specifically for versions like 1.17.1)
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) *(optional)*
 - MySQL server *(optional — see [MySQL Setup](MySQL-Setup))*
 
