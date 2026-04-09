@@ -1,6 +1,6 @@
 # OneInTheChamberReborn Wiki
 
-Welcome to the official documentation for **OneInTheChamberReborn** - a remade, fully-featured One in the Chamber PvP minigame plugin for Paper/Spigot 1.21+.
+Welcome to the official documentation for **OneInTheChamberReborn** - a remade, fully-featured One in the Chamber PvP minigame plugin for Paper/Spigot 1.17+.
 
 ---
 
@@ -21,8 +21,8 @@ Welcome to the official documentation for **OneInTheChamberReborn** - a remade, 
 
 ## Requirements
 
-- **Server:** Paper or Spigot 1.21+
-- **Java:** 21+
+- **Server:** Paper, Purpur or Spigot 1.17+
+- **Java:** 17+
 - **Optional:** [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) for placeholders
 - **Optional:** MySQL database for persistent cross-server stats
 
