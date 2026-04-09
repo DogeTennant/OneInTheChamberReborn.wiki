@@ -53,6 +53,6 @@ If you want to use placeholders on scoreboards, holograms, or other plugins, ins
 
 ## Updating
 
-To update to a newer version, replace the jar in your `/plugins` folder and restart your server. Configuration files are never overwritten on update — new keys are added with defaults automatically.
+To update to a newer version, replace the jar in your `/plugins` folder and restart your server. Configuration files are never overwritten on update - new keys are added with defaults automatically.
 
 > ⚠️ Always check the changelog before updating in case manual migration steps are noted.
