@@ -56,10 +56,12 @@ All admin commands require the `oitcr.admin` permission.
 | `/oitcr delspawn <arena> <number>` | Remove the selected spawn point |
 | `/oitcr set arena <arena>` | Set arena region - run twice at two corners |
 | `/oitcr set lobby <arena>` | Set lobby region - run twice at two corners |
+| `/oitcr setglobby` | Set a global lobby location at your current position. All players are sent here when a game ends or they leave. If not set, players return to where they were before joining. |
+| `/oitcr removeglobby` | Remove the global lobby. Players will go back to their pre-join location. |
 | `/oitcr region remove` | Remove the region you are currently standing in |
 | `/oitcr boundary` | Show particle border of the region you're standing in |
-| `/oitcr setminplayers <arena> <n>` | Override min players for this arena (-1 = use global) |
-| `/oitcr setmaxplayers <arena> <n>` | Override max players for this arena (-1 = use global) |
+| `/oitcr setminplayers <arena> <n>` | Override min players for this arena |
+| `/oitcr setmaxplayers <arena> <n>` | Override max players for this arena |
 
 ### Teleportation
 
