@@ -143,7 +143,7 @@ Before opening an arena to players, make sure:
 - [x] Arena is enabled (`/oitcr enable <name>`)
 - [ ] Arena region is set *(optional but recommended if you do not have mob spawn prevention plugin)*
 - [ ] Lobby region is set *(optional but recommended if you do not have mob spawn prevention plugin)*
-- [ ] Global lobby set with `/oitcr setglobby` *(optional — for hub-based servers)*
+- [ ] Global lobby set with `/oitcr setglobby` *(optional - for hub-based servers)*
 - [ ] Admin TP is set *(optional)*
 
 `/oitcr info <name>` will show you exactly what is and isn't configured.
