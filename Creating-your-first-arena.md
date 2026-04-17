@@ -120,6 +120,18 @@ Override the global min/max player settings for a specific arena:
 /oitcr setmaxplayers <arena_name> <number>
 ```
 
+  ### Optional - Set a global lobby
+
+  If you want all players to be sent to a central hub location after every game (instead of returning to where they were before joining), stand at that location and run:
+
+  /oitcr setglobby
+
+  This setting is server-wide and applies across all arenas. To remove it and revert to the default behavior:
+
+  /oitcr removeglobby
+
+  The global lobby location is saved in `config.yml` and persists across restarts.
+
 ---
 
 ## Checklist
@@ -131,6 +143,7 @@ Before opening an arena to players, make sure:
 - [x] Arena is enabled (`/oitcr enable <name>`)
 - [ ] Arena region is set *(optional but recommended if you do not have mob spawn prevention plugin)*
 - [ ] Lobby region is set *(optional but recommended if you do not have mob spawn prevention plugin)*
+- [ ] Global lobby set with `/oitcr setglobby` *(optional — for hub-based servers)*
 - [ ] Admin TP is set *(optional)*
 
 `/oitcr info <name>` will show you exactly what is and isn't configured.
